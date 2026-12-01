@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Cellular Fluorescence Analysis — conceptual illustration of cell segmentation and fluorescence quantification" width="100%">
+</p>
+
 <h1 align="center">Cellular Fluorescence Analysis</h1>
 <p align="center"><strong>Computational Cell Segmentation and Fluorescence Quantification</strong></p>
 <p align="center">Biomedical Imaging · Computer Vision · Quantitative Analysis</p>
